@@ -1,0 +1,9 @@
+
+# Ignore decommissioned / old software bundles
+Edunexa-1.8/DECOMISSIONED SOFTWARE/
+
+# Ignore PHP vendor deps
+**/vendor/
+
+# Ignore Stripe vendor (extra explicit)
+**/stripe-php/
